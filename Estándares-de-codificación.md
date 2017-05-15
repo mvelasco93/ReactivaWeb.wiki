@@ -1,3 +1,5 @@
+Obtenido de https://msdn.microsoft.com/es-es/library/aa291593(v=vs.71).aspx
+
 Para los estándares de codificación, nos guiaremos con el estándar de codificación de Microsoft. El cual se muestra a continuación:
 
 # Rutinas
@@ -38,5 +40,5 @@ Cuando ponga nombre a las columnas de las tablas, no repita el nombre de la tabl
 * Al dar nombre a los elementos, evite las palabras mal escritas comúnmente. Tenga también cuidado con las diferencias que existen entre las diferentes variedades regionales del idioma.
 * Evite las marcas tipográficas para identificar tipos de datos, como $ para las cadenas, o %para los enteros.
 
-Obtenido de https://msdn.microsoft.com/es-es/library/aa291593(v=vs.71).aspx
+
 El contenido va a estar en https://docs.google.com/document/d/1b9KUE3lMzVTAnZrpcV17dfUTgGPKIn6qMx88mvDFvDQ/edit# 
