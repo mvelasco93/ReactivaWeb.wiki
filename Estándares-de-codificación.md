@@ -1,6 +1,7 @@
 Obtenido de https://msdn.microsoft.com/es-es/library/aa291593(v=vs.71).aspx
 
-Para los estándares de codificación, nos guiaremos con el estándar de codificación de Microsoft. El cual se muestra a continuación:
+Para los estándares de codificación nos guiaremos con el estándar de codificación de Microsoft. 
+El cual se muestra a continuación
 
 # Rutinas
 
