@@ -1,4 +1,5 @@
 Obtenido de https://msdn.microsoft.com/es-es/library/aa291593(v=vs.71).aspx
+
 El contenido va a estar en: https://docs.google.com/document/d/1b9KUE3lMzVTAnZrpcV17dfUTgGPKIn6qMx88mvDFvDQ/edit# 
 
 Para los estándares de codificación, nos guiaremos con el estándar de codificación de Microsoft. El cual se muestra a continuación:
